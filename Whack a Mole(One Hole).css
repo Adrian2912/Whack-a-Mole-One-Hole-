@@ -1,0 +1,40 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-weight: bold;
+  font-family: Arial;
+}
+body {
+  background: radial-gradient(#41980a, #117c13) no-repeat fixed;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+#field {
+  background: #4F3727;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 1px 1px hsl(0deg 0% 0% / 0.075),
+      0 2px 2px hsl(0deg 0% 0% / 0.075),
+      0 4px 4px hsl(0deg 0% 0% / 0.075),
+      0 8px 8px hsl(0deg 0% 0% / 0.075),
+      0 16px 16px hsl(0deg 0% 0% / 0.075);
+}
+.hole {
+  background: #000;
+  padding: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+#score {
+  padding:10px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 1px hsl(0deg 0% 0% / 0.075),
+      0 2px 2px hsl(0deg 0% 0% / 0.075),
+      0 4px 4px hsl(0deg 0% 0% / 0.075),
+      0 8px 8px hsl(0deg 0% 0% / 0.075),
+      0 16px 16px hsl(0deg 0% 0% / 0.075);
+}

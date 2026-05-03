@@ -1,0 +1,1 @@
+This is a basic "Whack a Mole" game with only one hole, a mole spawns from the hole every 1-5 seconds and you have to hit it, if you hit it you will earn a point, if it escapes you will lose a point
